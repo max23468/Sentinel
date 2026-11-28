@@ -1,11 +1,11 @@
 {
-  "createdAt": "2026-11-21T16:02:01.618Z",
+  "createdAt": "2026-11-28T16:46:10.237Z",
   "sites": [
     {
       "id": "ortix",
       "name": "Ortix",
       "enabled": true,
-      "lastScanAt": "2026-11-21T15:58:01.819Z",
+      "lastScanAt": "2026-11-28T16:41:51.034Z",
       "totalUrls": 203,
       "htmlUrls": 47,
       "fileUrls": 156,
@@ -16,9 +16,9 @@
       "latestReport": {
         "siteId": "ortix",
         "siteName": "Ortix",
-        "filePath": "ortix-20261121T155801Z.md",
-        "linkHref": "/api/reports/ortix-20261121T155801Z.md",
-        "scanLabel": "21 nov 2026, 16:58",
+        "filePath": "ortix-20261128T164151Z.md",
+        "linkHref": "/api/reports/ortix-20261128T164151Z.md",
+        "scanLabel": "28 nov 2026, 17:41",
         "mode": "operativa",
         "baseline": false,
         "scannedCount": 236,
@@ -270,7 +270,7 @@
       "id": "sancarlo-sviluppo",
       "name": "San Carlo Sviluppo",
       "enabled": true,
-      "lastScanAt": "2026-11-21T16:00:18.422Z",
+      "lastScanAt": "2026-11-28T16:44:40.179Z",
       "totalUrls": 41,
       "htmlUrls": 14,
       "fileUrls": 27,
@@ -281,9 +281,9 @@
       "latestReport": {
         "siteId": "sancarlo-sviluppo",
         "siteName": "San Carlo Sviluppo",
-        "filePath": "sancarlo-sviluppo-20261121T160018Z.md",
-        "linkHref": "/api/reports/sancarlo-sviluppo-20261121T160018Z.md",
-        "scanLabel": "21 nov 2026, 17:00",
+        "filePath": "sancarlo-sviluppo-20261128T164440Z.md",
+        "linkHref": "/api/reports/sancarlo-sviluppo-20261128T164440Z.md",
+        "scanLabel": "28 nov 2026, 17:44",
         "mode": "operativa",
         "baseline": false,
         "scannedCount": 41,
@@ -314,26 +314,1826 @@
       "latestReport": {
         "siteId": "impresa-cogeb",
         "siteName": "Impresa Cogeb",
-        "filePath": "impresa-cogeb-20261121T160100Z.md",
-        "linkHref": "/api/reports/impresa-cogeb-20261121T160100Z.md",
-        "scanLabel": "21 nov 2026, 17:01",
+        "filePath": "impresa-cogeb-20261128T164607Z.md",
+        "linkHref": "/api/reports/impresa-cogeb-20261128T164607Z.md",
+        "scanLabel": "28 nov 2026, 17:46",
         "mode": "operativa",
         "baseline": false,
-        "scannedCount": 345,
+        "scannedCount": 1,
         "skippedCount": 0,
         "changesCount": 0,
-        "issuesCount": 0,
+        "issuesCount": 5,
         "knownIssuesCount": 0,
-        "emailRequired": false,
-        "emailSent": false,
+        "emailRequired": true,
+        "emailSent": true,
         "fatalCount": 0,
-        "issues": [],
+        "issues": [
+          {
+            "siteName": "impresa-cogeb",
+            "severity": "warning",
+            "url": "https://www.impresacogeb.it/sitemap.xml",
+            "message": "Sitemap non leggibile (415): https://www.impresacogeb.it/sitemap.xml"
+          },
+          {
+            "siteName": "impresa-cogeb",
+            "severity": "warning",
+            "url": "https://www.impresacogeb.it/",
+            "message": "Scansione bloccata da verifica anti-bot."
+          },
+          {
+            "siteName": "impresa-cogeb",
+            "severity": "warning",
+            "url": "https://www.impresacogeb.it/",
+            "message": "Copertura ridotta: 0 risorse valide su 345 URL precedenti."
+          },
+          {
+            "siteName": "impresa-cogeb",
+            "severity": "warning",
+            "url": "https://www.impresacogeb.it/",
+            "message": "Scansione incompleta: confronto sospeso e baseline precedente conservata."
+          },
+          {
+            "siteName": "impresa-cogeb",
+            "severity": "warning",
+            "url": "https://www.impresacogeb.it/",
+            "message": "Nessuna risorsa raccolta: sito irraggiungibile o scansione bloccata."
+          }
+        ],
         "knownIssues": [],
         "changes": []
       }
     }
   ],
   "resources": [
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2026/05/2025_12_08-Vista_01_Via-Bordoni_BRD.webp",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:07.760Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2026/05/2026_02_20-Vista-Gioia-sud_MUZ.webp",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:07.039Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/vista_03-scaled-1.webp",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:06.427Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/TRENTA5.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:04.896Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/Trentacoste_vista-12-diurna-3500px-scaled-1.webp",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:03.957Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/VITTORPISANI2.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:46:01.893Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/VITTORPISANI1.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:59.989Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-6.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:57.529Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-9.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:55.948Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-8.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:54.667Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-7-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:52.966Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-3-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:50.523Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-1-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:46.732Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna04_rev01_mod-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:44.485Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna03_rev00_mod-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:41.985Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna01_rev02-scaled.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:38.283Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/contact.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:34.910Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/phone.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:34.581Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/pin-info.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:34.246Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/zoom.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:33.921Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/law.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:33.598Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/buildings-not-sold.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:33.276Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/buildings.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:32.884Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/promotion.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:32.547Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/close.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:32.209Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/menu.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:31.870Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/logo.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:31.508Z"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-bordoni",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:28.912Z",
+      "title": "MILANO BORDONI - San Carlo"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-gioia",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:25.759Z",
+      "title": "MILANO GIOIA - San Carlo"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-trentacoste",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:22.786Z",
+      "title": "Milano Trentacoste: avanguardia del rinnovamento urbano"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-vittor-pisani",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:19.763Z",
+      "title": "Milano Vittor Pisani: nuovi spazi di verde inedito"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/residenza-leopardi",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:16.718Z",
+      "title": "Residenza Leopardi: una nuova direzione"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-mola-nuvolone",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:13.640Z",
+      "title": "Milano Mola Nuvolone: innovazione certificata"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti/milano-salaino",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:10.585Z",
+      "title": "Milano Salaino: un nuovo benessere abitativo"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/san-carlo-sviluppo-immobiliare",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:07.400Z",
+      "title": "San Carlo Sviluppo Immobiliare: una moderna società di sviluppo di interventi immobiliari residenziali a Monza."
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/contatti",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:04.267Z",
+      "title": "San Carlo Sviluppo Immobiliare: contattaci per richiedere informazioni."
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/privacy-policy",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:45:00.912Z",
+      "title": "San Carlo Sviluppo Immobiliare: la nostra privacy policy"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/cookie-policy",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:57.905Z",
+      "title": "San Carlo Sviluppo Immobiliare: la nostra cookie policy"
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/sviluppo-immobiliare",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:54.826Z",
+      "title": "San Carlo Sviluppo Immobiliare: premium experience."
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/progetti-immobiliari-milano",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:51.784Z",
+      "title": "San Carlo Sviluppo Immobiliare: realizziamo progetti immobiliari a milano con design urbano contemporaneo."
+    },
+    {
+      "siteName": "San Carlo Sviluppo",
+      "url": "https://sancarlosviluppo.com/",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:48.555Z",
+      "title": "San Carlo Sviluppo Immobiliare: Cinquant’anni di esperienza al servizio dell’innovazione."
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/page/2?woo_ajax=1",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:38.423Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-1638x2048.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:37.168Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-1229x1536.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.919Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-768x960.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.784Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-240x300.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.657Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/garage.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.529Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-640x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.406Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-500x500.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.276Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-150x150.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.146Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-1536x1024.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:36.024Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.781Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-1200x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.653Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-400x267.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.529Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-1536x1024.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.405Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.137Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-1200x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:35.011Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-400x267.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.886Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-1536x1024.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.766Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.643Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-1200x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.523Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-400x267.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.396Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-1536x1024.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.271Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.146Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-1200x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:34.025Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-400x267.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:33.901Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-600x600.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:33.782Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Living-Now.gif",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:33.663Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:33.421Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:33.164Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:32.911Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/vt-icon_active-1.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:32.665Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/3098-9-3loc-page-00002.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:32.537Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:32.405Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/10/04a.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:32.153Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Loggia_2026-520x680.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:31.880Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-privato_aggiornato-520x680.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:31.753Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Living-ultimo-piano_07-copia-2-520x680.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:31.620Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-1741x2048.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:31.485Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-1306x1536.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:31.085Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-768x903.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:30.801Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-680x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:30.664Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-255x300.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:30.525Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-1741x2048.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:30.383Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-1305x1536.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:29.804Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-768x904.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:29.500Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-680x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:29.336Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-255x300.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:29.176Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:29.021Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:28.705Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-500x450.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:28.239Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_638346730-500x450.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:28.089Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/pallino.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.946Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-hand-shake-7584668.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.803Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-sale-223671.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.664Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/heart.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.520Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/universita.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.386Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/plane.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.251Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/highway.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.124Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-metro-7442026.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:27.000Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-150x150.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:26.876Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-1741x2048.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:26.749Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-1305x1536.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:26.378Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-768x904.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:26.116Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-680x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.978Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-255x300.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.834Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01-768x496.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.693Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01-400x258.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.556Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-1536x1025.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.420Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:25.031Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-1199x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.893Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-400x267.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.625Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-1536x821.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.491Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-768x410.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.292Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-1300x695.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.154Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-400x214.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:24.013Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-1536x821.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.881Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-768x410.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.744Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-1300x695.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.614Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-400x214.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.485Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-1536x821.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.357Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-768x410.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.214Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-1300x695.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:23.079Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-400x214.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.939Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1000x534.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.799Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-100x53.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.660Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1536x821.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.520Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-768x410.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.369Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1300x695.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.225Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-400x214.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:22.082Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1000x534.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.941Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-100x53.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.800Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1536x821.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.664Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-768x410.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.521Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1300x695.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.384Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-400x214.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.245Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-500x500.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:21.105Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:20.968Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:20.420Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:20.276Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:19.473Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:19.328Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:19.188Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:19.047Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.904Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.632Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.499Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.369Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.239Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:18.109Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-150x150.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.974Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-150x150.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.844Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-800x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.718Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-800x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.591Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/tablet-pc-with-smart-home-settings-screen-768x531.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.463Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_223531792-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.337Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/12/area-book-crossing-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.214Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/12/Biblioteca-degli-attrezzi-1-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:17.085Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/close-up-man-holding-his-white-bicycle-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.959Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/view-from-business-startup-teamwork-concept-startup-partners-sitting-coworking-space-talking-about-future-project-looking-through-examples-work-laptop-digital-tablet-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.835Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/smiling-classmates-sitting-row-playground-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.713Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_133149645-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.478Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/man-with-keys-new-car-with-blurred-car-background-buying-new-car-credit-acquisition-new-modern-car-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.348Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_216466951-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.216Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_638346730-768x512.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:16.089Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser-768x177.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:15.963Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser-400x92.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:15.837Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:44:15.708Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-2048x1617.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:16.406Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-1536x1212.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:16.264Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-768x606.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:16.120Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-300x237.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:15.978Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1-768x188.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:15.829Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1-400x98.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:15.689Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:15.549Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-1741x2048.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:15.023Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-1305x1536.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:14.605Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-768x904.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:14.311Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-255x300.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:14.163Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Logo_AbitareCo_advisor-broker_negativo.svg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:14.020Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-1024x808.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:13.874Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-52-2loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:13.709Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-69-2loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:13.558Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-22-3loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:13.406Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-67-3loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:13.119Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-78-4loc-lastrico.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:12.833Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-78-4loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:12.505Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-35-4loc.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:12.104Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:11.837Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/portrait-young-attractive-couple-500x400.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:11.703Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_499890148-500x400.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:11.571Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_notturno.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:11.439Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:11.068Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-680x800.jpg",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:10.694Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortixlogow.png",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:10.557Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Abitareco_Informativa-2024_siti-cantiere-Contitolarita.pdf",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:10.422Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Abitareco_Privacy-Policy-2024_siti-cantiere-Co-titolarita.pdf",
+      "kind": "file",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:09.735Z"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/author/wp_4850431",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:09.456Z",
+      "title": "wp_4850431, Autore presso Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/project-cat/lighting",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:05.147Z",
+      "title": "Lighting Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/project-cat/kitchen",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:03.740Z",
+      "title": "Kitchen Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/project-cat/furniture",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:02.404Z",
+      "title": "Furniture Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/project-cat/decor",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:43:01.145Z",
+      "title": "Decor Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/project-cat/accessories",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:59.372Z",
+      "title": "Accessories Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/woodmart_slider/books-slider",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:57.807Z",
+      "title": "Books slider Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/trends",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:56.461Z",
+      "title": "Trends Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/table",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:55.021Z",
+      "title": "Table Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/style",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:53.566Z",
+      "title": "Style Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/sofa",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:52.419Z",
+      "title": "Sofa Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/news",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:51.194Z",
+      "title": "News Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/inspiratio",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:50.032Z",
+      "title": "Inspiratio Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/guide",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:48.907Z",
+      "title": "Guide Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/furniture",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:47.546Z",
+      "title": "Furniture Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/tag/chair",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:46.159Z",
+      "title": "Chair Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/category/inspiration",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:44.751Z",
+      "title": "Inspiration Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/category/furniture",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:43.502Z",
+      "title": "Furniture Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/category/design-trends",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:42.098Z",
+      "title": "Design trends Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/category/decoration",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:40.724Z",
+      "title": "Decoration Archivi - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/suspendisse-quam-at-vestibulum",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:39.113Z",
+      "title": "Suspendisse quam at vestibulum - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/netus-eu-mollis-hac-dignis",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:37.656Z",
+      "title": "Netus eu mollis hac dignis - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/et-vestibulum-quis-a-suspendisse",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:35.879Z",
+      "title": "Et vestibulum quis a suspendisse - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/imperdiet-mauris-a-nontin",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:34.269Z",
+      "title": "Imperdiet mauris a nontin - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/venenatis-nam-phasellus",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:32.987Z",
+      "title": "Venenatis nam phasellus - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/leo-uteu-ullamcorper",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:31.707Z",
+      "title": "Leo uteu ullamcorper - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/a-lacus-bibendum-pulvinar",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:29.940Z",
+      "title": "A lacus bibendum pulvinar - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/rhoncus-quisque-sollicitudin",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:28.584Z",
+      "title": "Rhoncus quisque sollicitudin - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio/potenti-parturient-parturie",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:27.201Z",
+      "title": "Potenti parturient parturie - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/portfolio",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:25.565Z",
+      "title": "Archivi Portfolio - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/promo",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:24.204Z",
+      "title": "Promo - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/residenze",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:22.732Z",
+      "title": "Residenze - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/progetto",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:21.434Z",
+      "title": "Progetto - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/investitori",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:19.598Z",
+      "title": "Investitori - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/location",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:18.302Z",
+      "title": "Location - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/plus-e-dotazioni",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:16.969Z",
+      "title": "Plus e Dotazioni - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/thankyou",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:14.395Z",
+      "title": "Thankyou - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/contatti",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:12.449Z",
+      "title": "Contatti - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/27/exploring-atlantas-modern-homes",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:11.149Z",
+      "title": "Exploring Atlanta’s modern homes - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/27/green-interior-design-inspiration",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:09.451Z",
+      "title": "Green interior design inspiration - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/27/collar-brings-back-coffee-brewing-ritual",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:07.738Z",
+      "title": "Collar brings back coffee brewing ritual - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/27/reinterprets-the-classic-bookshelf",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:06.332Z",
+      "title": "Reinterprets the classic bookshelf - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/27/creative-water-features-and-exterior",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:04.872Z",
+      "title": "Creative water features and exterior - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/26/minimalist-japanese-inspired-furniture",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:03.090Z",
+      "title": "Minimalist Japanese-inspired furniture - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/26/new-home-decor-from-john-doerson",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:42:01.549Z",
+      "title": "New home decor from John Doerson - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/2021/08/26/the-big-design-wall-likes-pictures",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:41:59.869Z",
+      "title": "The big design: Wall likes pictures - Ortix - Milano - Ortica"
+    },
+    {
+      "siteName": "Ortix",
+      "url": "https://www.ortix.it/",
+      "kind": "html",
+      "status": 200,
+      "lastSeenAt": "2026-11-28T16:41:58.132Z",
+      "title": "Home - Ortix - Milano - Ortica"
+    },
     {
       "siteName": "Impresa Cogeb",
       "url": "https://www.impresacogeb.it/public/gallery/images/1651840680_4.jpg",
@@ -2825,1864 +4625,126 @@
       "status": 200,
       "lastSeenAt": "2026-11-21T16:01:02.088Z",
       "title": "Impresa CO.GE.B. srl Costruzioni Generali"
-    },
+    }
+  ],
+  "recentResources": [
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2026/05/2025_12_08-Vista_01_Via-Bordoni_BRD.webp",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:00.866Z"
+      "lastSeenAt": "2026-11-28T16:46:07.760Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2026/05/2026_02_20-Vista-Gioia-sud_MUZ.webp",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:00.252Z"
+      "lastSeenAt": "2026-11-28T16:46:07.039Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/vista_03-scaled-1.webp",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:59.597Z"
+      "lastSeenAt": "2026-11-28T16:46:06.427Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/TRENTA5.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:58.719Z"
+      "lastSeenAt": "2026-11-28T16:46:04.896Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/Trentacoste_vista-12-diurna-3500px-scaled-1.webp",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:57.932Z"
+      "lastSeenAt": "2026-11-28T16:46:03.957Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/VITTORPISANI2.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:57.074Z"
+      "lastSeenAt": "2026-11-28T16:46:01.893Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2023/02/VITTORPISANI1.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:56.203Z"
+      "lastSeenAt": "2026-11-28T16:45:59.989Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-6.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:55.228Z"
+      "lastSeenAt": "2026-11-28T16:45:57.529Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-9.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:54.374Z"
+      "lastSeenAt": "2026-11-28T16:45:55.948Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/04/Settimo-terminato-8.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:53.534Z"
+      "lastSeenAt": "2026-11-28T16:45:54.667Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-7-scaled.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:52.670Z"
+      "lastSeenAt": "2026-11-28T16:45:52.966Z"
     },
     {
       "siteName": "San Carlo Sviluppo",
       "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-3-scaled.jpg",
       "kind": "file",
       "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:51.734Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Via-Mola-1-scaled.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:50.713Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna04_rev01_mod-scaled.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:49.706Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna03_rev00_mod-scaled.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:48.760Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/Valparaiso7_esterna01_rev02-scaled.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:47.659Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/contact.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:46.657Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/phone.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:46.279Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/pin-info.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:45.888Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/zoom.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:45.507Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/law.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:45.140Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/buildings-not-sold.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:44.792Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/buildings.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:44.394Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/uploads/2020/02/promotion.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:44.009Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/close.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:43.618Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/icons/menu.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:43.255Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/wp-content/themes/sancarlo/dist/images/logo.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:42.857Z"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-bordoni",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:41.050Z",
-      "title": "MILANO BORDONI - San Carlo"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-gioia",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:39.623Z",
-      "title": "MILANO GIOIA - San Carlo"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-trentacoste",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:38.183Z",
-      "title": "Milano Trentacoste: avanguardia del rinnovamento urbano"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-vittor-pisani",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:36.776Z",
-      "title": "Milano Vittor Pisani: nuovi spazi di verde inedito"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/residenza-leopardi",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:35.365Z",
-      "title": "Residenza Leopardi: una nuova direzione"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-mola-nuvolone",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:33.989Z",
-      "title": "Milano Mola Nuvolone: innovazione certificata"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti/milano-salaino",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:32.557Z",
-      "title": "Milano Salaino: un nuovo benessere abitativo"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/san-carlo-sviluppo-immobiliare",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:31.088Z",
-      "title": "San Carlo Sviluppo Immobiliare: una moderna società di sviluppo di interventi immobiliari residenziali a Monza."
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/contatti",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:29.596Z",
-      "title": "San Carlo Sviluppo Immobiliare: contattaci per richiedere informazioni."
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/privacy-policy",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:28.185Z",
-      "title": "San Carlo Sviluppo Immobiliare: la nostra privacy policy"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/cookie-policy",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:26.688Z",
-      "title": "San Carlo Sviluppo Immobiliare: la nostra cookie policy"
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/sviluppo-immobiliare",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:25.273Z",
-      "title": "San Carlo Sviluppo Immobiliare: premium experience."
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/progetti-immobiliari-milano",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:23.695Z",
-      "title": "San Carlo Sviluppo Immobiliare: realizziamo progetti immobiliari a milano con design urbano contemporaneo."
-    },
-    {
-      "siteName": "San Carlo Sviluppo",
-      "url": "https://sancarlosviluppo.com/",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:22.214Z",
-      "title": "San Carlo Sviluppo Immobiliare: Cinquant’anni di esperienza al servizio dell’innovazione."
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/page/2?woo_ajax=1",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:16.932Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-1638x2048.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.798Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-1229x1536.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.544Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-768x960.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.412Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-240x300.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.282Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/garage.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.153Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno-640x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:14.023Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-500x500.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.891Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-150x150.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.761Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-1536x1024.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.631Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.377Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-1200x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.242Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-400x267.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:13.112Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-1536x1024.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.982Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.726Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-1200x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.596Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03-400x267.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.453Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-1536x1024.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.312Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.177Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-1200x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:12.046Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT-400x267.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.913Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-1536x1024.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.781Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.645Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-1200x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.500Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-400x267.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.369Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-600x600.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.238Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Living-Now.gif",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:11.109Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:10.703Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_vista8_giardino-privato_REV03.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:10.418Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:10.162Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/vt-icon_active-1.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.908Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/3098-9-3loc-page-00002.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.780Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_living_PT.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.649Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/10/04a.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.395Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Loggia_2026-520x680.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.139Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-privato_aggiornato-520x680.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:09.009Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Living-ultimo-piano_07-copia-2-520x680.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:08.880Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-1741x2048.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:08.749Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-1306x1536.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:08.370Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-768x903.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:08.108Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-680x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:07.976Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato-255x300.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:07.844Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-1741x2048.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:07.715Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-1305x1536.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:07.215Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-768x904.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:06.958Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-680x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:06.828Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD-255x300.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:06.696Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/vista-giardino-condominiale_aggiornato.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:06.566Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/Trentacoste_Vista-2_Generale_rev01_HD.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:06.308Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_140221951-500x450.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.927Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_638346730-500x450.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.798Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/pallino.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.669Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-hand-shake-7584668.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.539Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-sale-223671.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.409Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/heart.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.280Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/universita.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.147Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/plane.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:05.017Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/highway.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:04.883Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/04/noun-metro-7442026.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:04.754Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-150x150.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:04.624Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-1741x2048.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:04.494Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-1305x1536.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:04.111Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-768x904.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.856Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-680x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.725Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01-255x300.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.595Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01-768x496.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.465Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01-400x258.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.330Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-1536x1025.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:03.185Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:02.793Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-1199x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:02.656Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887-400x267.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:02.393Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-1536x821.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:02.254Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-768x410.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:02.109Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-1300x695.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.968Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti-400x214.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.824Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-1536x821.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.686Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-768x410.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.542Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-1300x695.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.398Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket-400x214.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.253Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-1536x821.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:01.123Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-768x410.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.970Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-1300x695.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.837Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali-400x214.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.707Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1000x534.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.575Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-100x53.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.445Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1536x821.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.316Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-768x410.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.180Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-1300x695.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:00:00.050Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport-400x214.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.920Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1000x534.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.788Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-100x53.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.658Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1536x821.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.528Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-768x410.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.394Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-1300x695.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.263Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22-400x214.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.131Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-500x500.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:59.001Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/11/01.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:58.870Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/01.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:58.363Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_218496887.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:58.230Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:57.481Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:57.346Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie-e-ospedali.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:57.213Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole-e-sport.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:57.048Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti22.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.908Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ristoranti.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.643Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/supermarket.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.511Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/farmacie.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.382Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/scuole.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.252Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/trasporti.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:56.122Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-150x150.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.994Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-150x150.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.863Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Cameretta_250123_zaino-800x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.734Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Trentacoste_Bedroom-appartamento-9_02_madia-magnolia-800x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.601Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/tablet-pc-with-smart-home-settings-screen-768x531.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.470Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_223531792-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.340Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/12/area-book-crossing-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.209Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/12/Biblioteca-degli-attrezzi-1-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:55.079Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/close-up-man-holding-his-white-bicycle-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.948Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/view-from-business-startup-teamwork-concept-startup-partners-sitting-coworking-space-talking-about-future-project-looking-through-examples-work-laptop-digital-tablet-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.814Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/smiling-classmates-sitting-row-playground-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.681Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_133149645-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.428Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/man-with-keys-new-car-with-blurred-car-background-buying-new-car-credit-acquisition-new-modern-car-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.297Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_216466951-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.167Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_638346730-768x512.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:54.037Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser-768x177.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:53.907Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser-400x92.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:53.777Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logo-adviser.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:53.646Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-2048x1617.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.716Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-1536x1212.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.586Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-768x606.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.446Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-300x237.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.318Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1-768x188.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.188Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1-400x98.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:29.057Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:28.900Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-1741x2048.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:28.407Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-1305x1536.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:28.035Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-768x904.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.773Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-255x300.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.643Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Logo_AbitareCo_advisor-broker_negativo.svg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.514Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortix_logo_white_DEF-1024x808.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.384Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-52-2loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.256Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-69-2loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:27.123Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-22-3loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:26.994Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-67-3loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:26.745Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-78-4loc-lastrico.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:26.497Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-78-4loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:26.245Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/3098-35-4loc.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.988Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/logototalwhite-1.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.740Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/portrait-young-attractive-couple-500x400.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.611Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/AdobeStock_499890148-500x400.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.483Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_notturno.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.311Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2026/10/living_diurno.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:25.058Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/Koine_Trentacoste_Vista-10_Frontale_rev00-1-680x800.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:24.738Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2025/01/ortixlogow.png",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:24.610Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Abitareco_Informativa-2024_siti-cantiere-Contitolarita.pdf",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:24.480Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/wp-content/uploads/2024/11/Abitareco_Privacy-Policy-2024_siti-cantiere-Co-titolarita.pdf",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:23.982Z"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/author/wp_4850431",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:23.724Z",
-      "title": "wp_4850431, Autore presso Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/project-cat/lighting",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:21.982Z",
-      "title": "Lighting Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/project-cat/kitchen",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:20.552Z",
-      "title": "Kitchen Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/project-cat/furniture",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:19.288Z",
-      "title": "Furniture Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/project-cat/decor",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:17.858Z",
-      "title": "Decor Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/project-cat/accessories",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:16.527Z",
-      "title": "Accessories Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/woodmart_slider/books-slider",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:15.343Z",
-      "title": "Books slider Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/trends",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:14.029Z",
-      "title": "Trends Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/table",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:12.719Z",
-      "title": "Table Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/style",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:10.796Z",
-      "title": "Style Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/sofa",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:09.086Z",
-      "title": "Sofa Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/news",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:07.827Z",
-      "title": "News Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/inspiratio",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:06.346Z",
-      "title": "Inspiratio Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/guide",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:04.948Z",
-      "title": "Guide Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/furniture",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:03.346Z",
-      "title": "Furniture Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/tag/chair",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:01.440Z",
-      "title": "Chair Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/category/inspiration",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:59:00.004Z",
-      "title": "Inspiration Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/category/furniture",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:58.295Z",
-      "title": "Furniture Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/category/design-trends",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:56.344Z",
-      "title": "Design trends Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/category/decoration",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:54.837Z",
-      "title": "Decoration Archivi - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/suspendisse-quam-at-vestibulum",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:52.702Z",
-      "title": "Suspendisse quam at vestibulum - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/netus-eu-mollis-hac-dignis",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:50.125Z",
-      "title": "Netus eu mollis hac dignis - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/et-vestibulum-quis-a-suspendisse",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:48.070Z",
-      "title": "Et vestibulum quis a suspendisse - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/imperdiet-mauris-a-nontin",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:45.266Z",
-      "title": "Imperdiet mauris a nontin - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/venenatis-nam-phasellus",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:43.154Z",
-      "title": "Venenatis nam phasellus - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/leo-uteu-ullamcorper",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:41.735Z",
-      "title": "Leo uteu ullamcorper - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/a-lacus-bibendum-pulvinar",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:40.318Z",
-      "title": "A lacus bibendum pulvinar - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/rhoncus-quisque-sollicitudin",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:38.660Z",
-      "title": "Rhoncus quisque sollicitudin - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio/potenti-parturient-parturie",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:37.400Z",
-      "title": "Potenti parturient parturie - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/portfolio",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:35.508Z",
-      "title": "Archivi Portfolio - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/promo",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:33.998Z",
-      "title": "Promo - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/residenze",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:32.493Z",
-      "title": "Residenze - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/progetto",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:31.200Z",
-      "title": "Progetto - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/investitori",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:29.675Z",
-      "title": "Investitori - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/location",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:28.285Z",
-      "title": "Location - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/plus-e-dotazioni",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:26.290Z",
-      "title": "Plus e Dotazioni - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/thankyou",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:24.678Z",
-      "title": "Thankyou - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/contatti",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:23.525Z",
-      "title": "Contatti - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/27/exploring-atlantas-modern-homes",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:22.156Z",
-      "title": "Exploring Atlanta’s modern homes - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/27/green-interior-design-inspiration",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:20.845Z",
-      "title": "Green interior design inspiration - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/27/collar-brings-back-coffee-brewing-ritual",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:19.479Z",
-      "title": "Collar brings back coffee brewing ritual - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/27/reinterprets-the-classic-bookshelf",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:17.607Z",
-      "title": "Reinterprets the classic bookshelf - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/27/creative-water-features-and-exterior",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:15.936Z",
-      "title": "Creative water features and exterior - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/26/minimalist-japanese-inspired-furniture",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:14.420Z",
-      "title": "Minimalist Japanese-inspired furniture - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/26/new-home-decor-from-john-doerson",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:12.960Z",
-      "title": "New home decor from John Doerson - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/2021/08/26/the-big-design-wall-likes-pictures",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:11.509Z",
-      "title": "The big design: Wall likes pictures - Ortix - Milano - Ortica"
-    },
-    {
-      "siteName": "Ortix",
-      "url": "https://www.ortix.it/",
-      "kind": "html",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T15:58:09.668Z",
-      "title": "Home - Ortix - Milano - Ortica"
+      "lastSeenAt": "2026-11-28T16:45:50.523Z"
     }
   ],
-  "recentResources": [
+  "issues": [
     {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840680_4.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.729Z"
+      "siteName": "impresa-cogeb",
+      "severity": "warning",
+      "url": "https://www.impresacogeb.it/sitemap.xml",
+      "message": "Sitemap non leggibile (415): https://www.impresacogeb.it/sitemap.xml"
     },
     {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840595_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.591Z"
+      "siteName": "impresa-cogeb",
+      "severity": "warning",
+      "url": "https://www.impresacogeb.it/",
+      "message": "Scansione bloccata da verifica anti-bot."
     },
     {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840527_2.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.455Z"
+      "siteName": "impresa-cogeb",
+      "severity": "warning",
+      "url": "https://www.impresacogeb.it/",
+      "message": "Copertura ridotta: 0 risorse valide su 345 URL precedenti."
     },
     {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840375_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.314Z"
+      "siteName": "impresa-cogeb",
+      "severity": "warning",
+      "url": "https://www.impresacogeb.it/",
+      "message": "Scansione incompleta: confronto sospeso e baseline precedente conservata."
     },
     {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840311_2.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.177Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1660228139_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:02:00.036Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840177_2.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.897Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840114_1.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.763Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1651840057_2.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.621Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1702553122_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.481Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1660226272_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.339Z"
-    },
-    {
-      "siteName": "Impresa Cogeb",
-      "url": "https://www.impresacogeb.it/public/gallery/images/1719495804_0.jpg",
-      "kind": "file",
-      "status": 200,
-      "lastSeenAt": "2026-11-21T16:01:59.077Z"
+      "siteName": "impresa-cogeb",
+      "severity": "warning",
+      "url": "https://www.impresacogeb.it/",
+      "message": "Nessuna risorsa raccolta: sito irraggiungibile o scansione bloccata."
     }
   ],
-  "issues": [],
   "knownIssues": [
     {
       "siteName": "ortix",
@@ -4923,7 +4985,7 @@
     "htmlUrls": 138,
     "fileUrls": 451,
     "changes": 0,
-    "issues": 0,
+    "issues": 5,
     "knownIssues": 33
   }
 }
