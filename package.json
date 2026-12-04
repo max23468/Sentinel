@@ -28,7 +28,7 @@
     "@vercel/functions": "^3.9.11",
     "cheerio": "^1.2.0",
     "commander": "^15.0.0",
-    "fast-xml-parser": "^5.11.2",
+    "fast-xml-parser": "^5.12.1",
     "nodemailer": "^10.1.4",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
